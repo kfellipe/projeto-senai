@@ -22,3 +22,10 @@ while True:
 
             lista_itens.append(novo_item)
             print("Item cadastrado com sucesso!")
+
+        case 2:
+
+            for item in lista_itens:
+
+                print(f"Nome: {item["nome"]}")
+                print(f"Valor: {item["valor"]}")
