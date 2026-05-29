@@ -24,8 +24,9 @@ while True:
             print("Item cadastrado com sucesso!")
 
         case 2:
-
+            print("-" * 20)
             for item in lista_itens:
-
+                print("=" * 20)
                 print(f"Nome: {item["nome"]}")
                 print(f"Valor: {item["valor"]}")
+                print("=" * 20)
