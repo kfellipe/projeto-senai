@@ -1,4 +1,22 @@
-lista_itens = []
+dev = True
+
+if dev == True:
+    item1 = {
+        "nome": "Item1",
+        "valor": "24"
+    }
+    item2 = {
+        "nome": "Item2",
+        "valor": "26"
+    }
+    item3 = {
+        "nome": "Item3",
+        "valor": "27"
+    }
+    lista_itens = [item1, item2, item3]
+
+else:
+    lista_itens = []
 
 while True:
     print("""--- MENU ---
