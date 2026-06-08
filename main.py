@@ -1,3 +1,6 @@
+def mostrar_linha():
+    print("-" * 20)
+
 dev = True
 
 if dev == True:
@@ -42,12 +45,12 @@ while True:
             lista_itens.append(novo_item)
             print("Item cadastrado com sucesso!")
         case 2:
-            print("-" * 20)
+            mostrar_linha()
             for item in lista_itens:
-                print("=" * 20)
+                mostrar_linha()
                 print(f"Nome: {item["nome"]}")
                 print(f"Valor: {item["valor"]}")
-                print("=" * 20)
+                mostrar_linha()
         case 3:
             nome = input("Digite o nome do produto para remover: ")
             for item in lista_itens:
